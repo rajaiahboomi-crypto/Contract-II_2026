@@ -1,0 +1,24 @@
+<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Contract-II Last-Minute Revision Portal — Bare Act Edition — 15 Theory + 15 Problems</title>
+<link rel="stylesheet" href="style.css">
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#17365d">
+<link rel="icon" href="icons/icon-192.png"></head>
+<body><header><h1>Contract-II Last-Minute Revision Portal — Bare Act Edition</h1><p>Final Version 6: 15 Theory Questions + 15 Problems • Click every Section for Bare Act wording, simple meaning, memory trick and case law</p></header>
+<div class="wrap">
+<section class="panel"><div class="filters">
+<div><label>Search</label><input id="search" placeholder="Question, Act, Section, Case Law..."></div>
+<div><label>Category</label><select id="category"><option value="">Theory + Problems</option><option>Theory</option><option>Problem</option></select></div>
+<div><label>Act</label><select id="act"><option value="">All Acts</option></select></div>
+<div><label>Section</label><select id="section"><option value="">All Sections</option></select></div>
+<div><label>Case Law</label><select id="case"><option value="">All Case Laws</option></select></div>
+</div><div class="actions"><button id="apply">Apply Filters</button><button class="alt" id="reset">Reset</button><button class="alt" id="theoryBtn">15 Theory</button><button class="alt" id="problemBtn">15 Problems</button></div>
+<div class="meta"><span class="pill" id="count">30 questions</span><span class="pill">Click a theory question for full legal framework</span><span class="pill">Click a problem for IRAC</span></div></section>
+<section class="panel"><div class="results" id="results"></div></section></div>
+<div class="modal" id="modal"><div class="dialog"><div class="head"><h2 id="title"></h2><button class="close" id="close">✕</button></div><div class="body" id="body"></div></div></div>
+<script src="app.js"></script>
+<script>
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => navigator.serviceWorker.register("./sw.js"));
+}
+</script></body></html>
